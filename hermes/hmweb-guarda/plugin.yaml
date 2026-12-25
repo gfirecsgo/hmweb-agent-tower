@@ -1,0 +1,8 @@
+name: hmweb-guarda
+version: 0.2.0
+description: "HMWEB: leitura e escrita so na pasta do projeto, com uma aprovacao humana por tarefa."
+kind: standalone
+provides_hooks:
+  - pre_tool_call
+  - post_approval_response
+  - on_session_end

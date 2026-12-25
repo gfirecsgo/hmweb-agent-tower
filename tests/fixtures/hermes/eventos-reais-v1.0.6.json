@@ -1,0 +1,167 @@
+{
+ "streamStart": {
+  "hook_event_name": "on_stream_start",
+  "profile": "development",
+  "tool_name": null,
+  "tool_input": null,
+  "session_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85",
+  "cwd": "/home/user/work/hermes-src",
+  "extra": {
+   "turn_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85:local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85:db56efdc",
+   "iteration": 1,
+   "model": "roteiro",
+   "provider": "custom",
+   "surface": "cli",
+   "telemetry_schema_version": "hermes.observer.v1",
+   "kanban_task_id": ""
+  },
+  "delivery_id": "add9fc3306d94868a2a5242675a89905",
+  "timestamp": "2026-12-24T14:35:09.378412Z"
+ },
+ "sessionStart": {
+  "hook_event_name": "on_session_start",
+  "profile": "development",
+  "tool_name": null,
+  "tool_input": null,
+  "session_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85",
+  "cwd": "/home/user/work/hermes-src",
+  "extra": {
+   "model": "roteiro",
+   "platform": "cli",
+   "telemetry_schema_version": "hermes.observer.v1",
+   "kanban_task_id": ""
+  },
+  "delivery_id": "51c58a95b5bc4f69912c01993e376c81",
+  "timestamp": "2026-12-24T14:35:09.307820Z"
+ },
+ "toolStart": {
+  "hook_event_name": "pre_tool_call",
+  "profile": "development",
+  "tool_name": "terminal",
+  "tool_input": {
+   "command": "wc -c index.html && sleep 2"
+  },
+  "session_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85",
+  "cwd": "/home/user/work/hermes-src",
+  "extra": {
+   "task_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85",
+   "tool_call_id": "call_DEV_4",
+   "turn_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85:local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85:db56efdc",
+   "api_request_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85:local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85:db56efdc:api:2",
+   "middleware_trace": [],
+   "conversation_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85",
+   "telemetry_schema_version": "hermes.observer.v1",
+   "kanban_task_id": ""
+  },
+  "delivery_id": "5e8b5a105fb14b21a5f4caa4c2f2bf60",
+  "timestamp": "2026-12-24T14:35:10.134171Z"
+ },
+ "toolEnd": {
+  "hook_event_name": "post_tool_call",
+  "profile": "development",
+  "tool_name": "terminal",
+  "tool_input": {
+   "command": "wc -c index.html && sleep 2"
+  },
+  "session_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85",
+  "cwd": "/home/user/work/hermes-src",
+  "extra": {
+   "result": "{\"output\": \"54 index.html\", \"exit_code\": 0, \"error\": null}",
+   "task_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85",
+   "tool_call_id": "call_DEV_4",
+   "turn_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85:local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85:db56efdc",
+   "api_request_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85:local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85:db56efdc:api:2",
+   "conversation_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85",
+   "duration_ms": 2242,
+   "status": "ok",
+   "error_type": null,
+   "error_message": null,
+   "middleware_trace": [],
+   "telemetry_schema_version": "hermes.observer.v1",
+   "kanban_task_id": ""
+  },
+  "delivery_id": "330b285101c14270a6cad9092c6a34f8",
+  "timestamp": "2026-12-24T14:35:12.375057Z"
+ },
+ "toolError": {
+  "hook_event_name": "post_tool_call",
+  "profile": "development",
+  "tool_name": "read_file",
+  "tool_input": {
+   "path": "nao-existe.html"
+  },
+  "session_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85",
+  "cwd": "/home/user/work/hermes-src",
+  "extra": {
+   "result": "{\"content\": \"\", \"total_lines\": 0, \"file_size\": 0, \"truncated\": false, \"is_binary\": false, \"is_image\": false, \"error\": \"File not found: /projeto/nao-existe.html\", \"not_found\": true, \"similar_files\": [\"/projeto/index.html\"]}",
+   "task_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85",
+   "tool_call_id": "call_DEV_6",
+   "turn_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85:local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85:db56efdc",
+   "api_request_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85:local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85:db56efdc:api:3",
+   "conversation_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85",
+   "duration_ms": 104,
+   "status": "error",
+   "error_type": "tool_error",
+   "error_message": "File not found: /projeto/nao-existe.html",
+   "middleware_trace": [],
+   "telemetry_schema_version": "hermes.observer.v1",
+   "kanban_task_id": ""
+  },
+  "delivery_id": "a18fac153f7d47368321c41e2b24c804",
+  "timestamp": "2026-12-24T14:35:12.825719Z"
+ },
+ "turnEnd": {
+  "hook_event_name": "on_session_end",
+  "profile": "development",
+  "tool_name": null,
+  "tool_input": null,
+  "session_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85",
+  "cwd": "/home/user/work/hermes-src",
+  "extra": {
+   "task_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85",
+   "turn_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85:local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85:db56efdc",
+   "completed": true,
+   "failed": false,
+   "interrupted": false,
+   "turn_exit_reason": "text_response(finish_reason=stop)",
+   "model": "roteiro",
+   "platform": "cli",
+   "conversation_id": "local-ac663eced7c8da35be4b3344b4b0fc4be489a46be0d493e1b9b5ba8e75672a85",
+   "failure_class": null,
+   "failure_retryable": null,
+   "failure_resets_at": null,
+   "failure_attempts": null,
+   "telemetry_schema_version": "hermes.observer.v1",
+   "kanban_task_id": ""
+  },
+  "delivery_id": "e52eea8fbdac492f830f49d3efab00d5",
+  "timestamp": "2026-12-24T14:35:13.180523Z"
+ },
+ "turnFailed": {
+  "hook_event_name": "on_session_end",
+  "profile": "ceo",
+  "tool_name": null,
+  "tool_input": null,
+  "session_id": "local-b2ea866fb7e83ea19ff4c617685f6440a9ee2cb370ba6fc40a24e4b2a45f3cca",
+  "cwd": "/home/user/work/hermes-src",
+  "extra": {
+   "task_id": "local-b2ea866fb7e83ea19ff4c617685f6440a9ee2cb370ba6fc40a24e4b2a45f3cca",
+   "turn_id": "local-b2ea866fb7e83ea19ff4c617685f6440a9ee2cb370ba6fc40a24e4b2a45f3cca:local-b2ea866fb7e83ea19ff4c617685f6440a9ee2cb370ba6fc40a24e4b2a45f3cca:6c55f9e3",
+   "model": "roteiro",
+   "platform": "cli",
+   "completed": false,
+   "failed": true,
+   "interrupted": false,
+   "conversation_id": "local-b2ea866fb7e83ea19ff4c617685f6440a9ee2cb370ba6fc40a24e4b2a45f3cca",
+   "turn_exit_reason": "format_error",
+   "failure_class": "format_error",
+   "failure_retryable": false,
+   "failure_resets_at": null,
+   "failure_attempts": 1,
+   "telemetry_schema_version": "hermes.observer.v1",
+   "kanban_task_id": ""
+  },
+  "delivery_id": "af0327a95d1442e9bfbf9705af97114e",
+  "timestamp": "2026-12-24T14:35:16.215545Z"
+ }
+}

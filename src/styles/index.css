@@ -1,0 +1,79 @@
+@import 'tailwindcss';
+
+/*
+ * Agent Office 3D design tokens.
+ * HMWEB palette, from hmwebstudio.com.br: navy surfaces, cyan (#37c8ff) as the single accent,
+ * white + grey text, terminal-flavoured typography. No heavy gradients.
+ */
+@theme {
+  --font-sans: 'Space Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+  --color-brand: #37c8ff;
+  --color-brand-200: #c3ecff;
+  --color-brand-300: #8fdcff;
+  --color-brand-400: #5fd1ff;
+  --color-brand-600: #16a9ed;
+  --color-brand-700: #0f7fb8;
+  --color-brand-900: #0b2f4a;
+
+  --color-ink-950: #070b14;
+  --color-ink-900: #0b1322;
+  --color-ink-850: #0e1829;
+  --color-ink-800: #132036;
+  --color-ink-700: #1d2c45;
+  --color-ink-600: #2c3e5c;
+  --color-ink-500: #455a7b;
+  --color-ink-400: #8195b3; /* >= 4.5:1 on ink-950..ink-800 (WCAG AA) */
+  --color-ink-300: #9fb0c6;
+  --color-ink-200: #c7d3e3;
+  --color-ink-100: #f4f7ff;
+
+  --color-state-available: #77dd77;
+  --color-state-working: #7fb8ff;
+  --color-state-waiting: #ffd166;
+  --color-state-done: #a3e8a3;
+  --color-state-error: #ff5f5f;
+  --color-state-disconnected: #8195b3;
+  --color-state-blocked: #ff9a62;
+  --color-state-delivered: #a3e8a3;
+  --color-state-inactive: #8195b3;
+  --color-state-stopped: #ff8a8a;
+  --color-state-unknown: #b39dff;
+}
+
+html,
+body,
+#root {
+  background: var(--color-ink-950);
+  color: var(--color-ink-100);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-brand) 35%, transparent);
+  color: #fff;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-ink-600) transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+/* HMWEB: changing floors uncovers the new one. Without animation it just appears. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

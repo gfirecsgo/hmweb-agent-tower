@@ -1,0 +1,57 @@
+/* Floor tags of the building view: they sit to the left of the point they mark. */
+.floor-tag {
+  position: absolute;
+  right: 6px;
+  top: 0;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+  border: 0;
+  background: none;
+  color: #eef6ff;
+  font-family: 'Space Grotesk Variable', sans-serif;
+  white-space: nowrap;
+  cursor: pointer;
+  pointer-events: auto;
+}
+.floor-tag-n {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.floor-tag-name {
+  max-width: 132px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.15;
+  text-align: left;
+  white-space: normal;
+  text-shadow: 0 1px 6px #050a14;
+}
+.floor-tag-line {
+  width: 30px;
+  height: 1px;
+  background: var(--accent);
+  opacity: 0.8;
+}
+.floor-tag-wait {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--color-state-waiting, #ffd166);
+}
+.floor-tag:hover .floor-tag-name,
+.floor-tag:focus-visible .floor-tag-name {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 639px) {
+  /* Phones use the row of floors at the top. */
+  .floor-tag {
+    display: none;
+  }
+}
